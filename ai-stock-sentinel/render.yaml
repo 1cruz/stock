@@ -2,6 +2,7 @@ services:
   - type: web
     name: ai-stock-analyzer
     env: node
+    rootDir: ai-stock-sentinel
     buildCommand: npm install --include=dev && npm run build
     startCommand: npm start
     envVars:
