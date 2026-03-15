@@ -1,0 +1,9 @@
+{
+	"appId": "com.aistocksentinel.app",
+	"appName": "AI Stock Sentinel",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	},
+	"packageClassList": []
+}

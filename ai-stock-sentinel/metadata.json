@@ -1,0 +1,5 @@
+{
+  "name": "AI Stock Sentinel",
+  "description": "AI-powered stock monitoring and analysis app with custom rule engine and Gemini integration.",
+  "requestFramePermissions": []
+}
